@@ -1,5 +1,5 @@
 <ol class="publication-list">
-  {% for publication in site.data.publications %}
+  {% for publication in site.data.publications.published %}
   {% if include.selected != true or publication.selected == true %}
   <li class="publication">
     <div class="publication-meta"><span>{{ publication.year }}</span><span>{{ publication.type }}</span></div>

@@ -39,7 +39,12 @@
     </header>
     <div class="shell site-layout">
       <aside class="author-profile" aria-label="About {{ author.name | escape }}">
-        <img class="author-avatar" src="{{ author.portrait | relative_url }}" width="192" height="192" alt="Portrait of {{ author.name | escape }}" fetchpriority="high">
+        {% assign portrait_url = author.portrait | relative_url %}
+        <div class="author-avatar">
+          <div class="author-avatar-crop" style="--portrait-image: url({{ portrait_url | jsonify | escape }});">
+            <img class="author-avatar-photo" src="{{ portrait_url | escape }}" width="920" height="1380" alt="Portrait of {{ author.name | escape }}" fetchpriority="high">
+          </div>
+        </div>
         <div class="author-bio">
           <h2>{{ author.name | escape }}</h2>
           <p>{{ author.role | escape }}</p>

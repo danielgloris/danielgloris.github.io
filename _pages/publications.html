@@ -14,7 +14,7 @@ description: "Publications and submitted manuscripts by Daniel Gloris on politic
 <section aria-labelledby="submitted-manuscripts">
   <h2 id="submitted-manuscripts">Submitted manuscripts</h2>
   <ol class="publication-list">
-    {% for manuscript in site.data.manuscripts %}
+    {% for manuscript in site.data.publications.submitted %}
     <li class="publication">
       <div class="publication-meta">{{ manuscript.year }}</div>
       <h3>{{ manuscript.title | escape }}</h3>

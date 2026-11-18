@@ -18,13 +18,12 @@ My research draws on political psychology to study political attitudes and behav
 ## Academic positions
 
 {% assign homepage_positions = site.data.profile.positions | where: 'homepage', true %}
-{% for position in homepage_positions %}- **{{ position.title }}**{% if position.institution %}, {{ position.institution }}{% endif %} ({{ position.period }}).
+{% for position in homepage_positions %} - **{{ position.title }}**{% if position.institution %}, {{ position.institution }}{% endif %} ({{ position.period }}).
 {% endfor %}
 
 ## Education
 
-- **PhD in Political Science (in progress)**, TU Dortmund University (expected completion in 2027).
-- **MA in Political Science and MA in Philosophy**, Philipps University Marburg (2019).
-- **BA in Political Science**, Philipps University Marburg (2015).
+{% for degree in site.data.profile.education %} - **{{ degree.title }}**, {{ degree.institution }} ({{ degree.period }}).
+{% endfor %}
 
 Further information about my work is available on the [research]({{ '/research/' | relative_url }}), [publications]({{ '/publications/' | relative_url }}), [talks]({{ '/talks/' | relative_url }}), and [teaching]({{ '/teaching/' | relative_url }}) pages. You can also [view my CV]({{ '/cv/' | relative_url }}) or [download the full CV (PDF)]({{ site.data.profile.cv | relative_url }}).

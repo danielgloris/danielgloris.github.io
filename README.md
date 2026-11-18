@@ -14,31 +14,31 @@ Nach dem Speichern einer Datei die Browserseite neu laden. Nach Änderungen in `
 
 | Was du ändern möchtest | Datei oder Ordner |
 | --- | --- |
-| Startseite und Vorstellung | [`_pages/about.md`](_pages/about.md) |
+| Vorstellungstext auf der Startseite | [`_pages/about.md`](_pages/about.md) |
+| Ausbildung auf der Startseite und im Web-CV | [`_data/profile.yml`](_data/profile.yml), Abschnitt `education` |
+| Akademische Positionen auf der Startseite und im Web-CV | [`_data/profile.yml`](_data/profile.yml), Abschnitt `positions` |
 | Text der Forschungsseite | [`_pages/research.md`](_pages/research.md) |
-| Veröffentlichte Arbeiten | [`_data/publications.yml`](_data/publications.yml) |
-| Eingereichte Manuskripte | [`_data/manuscripts.yml`](_data/manuscripts.yml) |
-| Replikationsmaterial und Platzhalter während des Reviews | [`_data/replication.yml`](_data/replication.yml); Seitenaufbau in [`_pages/replication.html`](_pages/replication.html) |
+| Veröffentlichte Arbeiten und eingereichte Manuskripte | [`_data/publications.yml`](_data/publications.yml), Abschnitte `published` und `submitted` |
+| Replikationsmaterial und Platzhalter während des Reviews | [`_pages/replication.md`](_pages/replication.md) |
 | Vorträge | [`_data/talks.yml`](_data/talks.yml) |
-| Thematische Übersicht der Lehre | [`_data/teaching.yml`](_data/teaching.yml) |
-| Name, Position, Universität, Forschungsinteressen, Kontaktdaten, Profil-Links und Stationen im CV | [`_data/profile.yml`](_data/profile.yml) |
+| Thematische Übersicht der Lehre | [`_pages/teaching.md`](_pages/teaching.md) |
+| Name, aktuelle Position, Universität, Forschungsinteressen, Kontaktdaten und Profil-Links | [`_data/profile.yml`](_data/profile.yml) |
 | Abschnittsaufbau des Web-CV | [`_pages/cv.md`](_pages/cv.md) |
 | Text und Aufbau der Kontaktseite | [`_pages/contact.md`](_pages/contact.md) |
 | Reihenfolge und Namen der Menüpunkte | [`_data/navigation.yml`](_data/navigation.yml) |
 | Porträt | [`images/daniel-gloris.jpg`](images/daniel-gloris.jpg) |
 | CV zum Download | [`files/CV_DanielGloris.pdf`](files/CV_DanielGloris.pdf) |
 
-In `_data` stehen die Angaben, die die Website automatisch in ihre Listen einsetzt. Für eine neue Veröffentlichung kannst du in `_data/publications.yml` einen vorhandenen Block kopieren und Titel, Jahr und DOI anpassen. Behalte dabei die Einrückung bei. Die Dateien `_pages/publications.html`, `_pages/talks.html` und `_pages/teaching.html` bestimmen, wie diese Listen auf den jeweiligen Seiten angezeigt werden.
+Die Markdown-Dateien (`.md`) in `_pages` kannst du wie Textdateien bearbeiten. In `_data` stehen die Angaben, aus denen die Website ihre Listen erzeugt. Für eine neue Veröffentlichung oder ein eingereichtes Manuskript kannst du in `_data/publications.yml` einen Eintrag aus dem passenden Abschnitt kopieren und die Angaben anpassen. Behalte dabei die Einrückung bei.
 
-In `_data/profile.yml` erscheinen alle Einträge unter `positions` im Web-CV. Mit `homepage: true` zeigst du eine Position zusätzlich auf der Startseite an.
+Ändere Ausbildungsdaten einmal unter `education` in `_data/profile.yml`. Die Startseite zeigt Titel, Hochschule und Zeitraum als Stichpunkte. Das Web-CV zeigt zusätzlich Angaben wie Dissertation und Betreuung. Die herunterladbare PDF ist eine separate Datei.
 
-Sobald ein Replikationspaket verfügbar ist, ersetze `entries: []` in `_data/replication.yml` durch eine Liste wie diese. Der Platzhalter verschwindet, sobald ein Eintrag hinterlegt ist.
+Alle Einträge unter `positions` erscheinen im Web-CV. Mit `homepage: true` zeigst du eine Position zusätzlich auf der Startseite an.
 
-```yaml
-entries:
-  - title: "Titel der Publikation"
-    repository: "OSF"
-    url: "Hier die vollständige Projekt- oder Datensatz-URL einsetzen"
+Sobald ein Replikationspaket verfügbar ist, ersetze den Platzhaltersatz in `_pages/replication.md` durch einen Eintrag wie diesen. Setze als Link die Projektadresse bei OSF oder Harvard Dataverse ein.
+
+```markdown
+- **Title of the publication** ([Replication materials on OSF](https://osf.io/))
 ```
 
 Wenn du Porträt oder PDF ersetzt, behalte den Dateinamen bei oder passe den Eintrag `portrait` bzw. `cv` in `_data/profile.yml` an.
@@ -48,8 +48,8 @@ Wenn du Porträt oder PDF ersetzt, behalte den Dateinamen bei oder passe den Ein
 - [`_layouts/academic.html`](_layouts/academic.html) bestimmt den Aufbau aller Seiten: Kopfzeile, Navigation, Profilspalte, Inhaltsbereich und Fußzeile.
 - [`assets/css/academic.css`](assets/css/academic.css) bestimmt das Aussehen: Farben, Schrift, Abstände, Spaltenbreiten und mobile Darstellung.
 - Die Farben stehen ganz oben in `:root`. `--paper` ist der Seitenhintergrund, `--surface` die Farbe von Kopf- und Fußzeile, `--line` die Farbe der Trennlinien, `--accent` die allgemeine Linkfarbe und `--doi-link` das Blau der DOI-Links.
-- Die Bildgröße steht unter `.author-profile` bei `--portrait-size`. Kleinere Größen für schmale Fenster stehen in den `@media`-Abschnitten. Den Bildausschnitt bestimmt `object-position` unter `.author-avatar`.
-- In [`_includes/`](_includes/) liegen wiederverwendete Bausteine, etwa die Profil-Links und die Anzeige von Veröffentlichungen, Lehrthemen und CV-Einträgen.
+- Die Kreisgröße steht unter `.author-profile` bei `--portrait-size`. Kleinere Größen für schmale Fenster stehen in den `@media`-Abschnitten. Mit einem kleineren Wert für `--portrait-zoom` zeigst du mehr vom Foto. `object-position` unter `.author-avatar-photo` verschiebt den Ausschnitt.
+- In [`_includes/`](_includes/) liegen Bausteine für die Profil-Links, Veröffentlichungen und CV-Einträge.
 
 ## Technische Dateien
 
