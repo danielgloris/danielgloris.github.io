@@ -16,14 +16,13 @@ plugins: []
 include:
   - _pages
 
-# Lokale Werkzeuge, Abhängigkeiten und Dokumentation nicht als Website ausgeben.
+# Lokale Werkzeuge und Abhängigkeiten nicht als Website ausgeben.
 exclude:
   - .bundle
   - .jekyll-cache
   - Gemfile
   - Gemfile.lock
   - LICENSE
-  - README.md
   - package.json
   - package-lock.json
   - scripts
