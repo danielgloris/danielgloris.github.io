@@ -14,7 +14,7 @@ My main research areas are political behaviour and political psychology, with a 
 
 ### Substantive
 
-- Political psychology, political attitudes and behaviour, political and social tolerance, climate change attitudes, political polarisation, political philosophy.
+- Political psychology, political attitudes and behaviour, political and social tolerance, climate change attitudes, political polarisation, political theory.
 
 ### Methodological
 
