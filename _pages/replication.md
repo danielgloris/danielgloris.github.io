@@ -2,7 +2,7 @@
 layout: academic
 title: Replication materials
 permalink: /replication/
-description: "Data, code, and documentation for reproducing Daniel Gloris’s research."
+description: "Information on the availability of replication data, code, and documentation for Daniel Gloris’s research."
 ---
 # Replication materials
 

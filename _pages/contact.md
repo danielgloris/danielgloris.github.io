@@ -6,23 +6,23 @@ description: "Contact Daniel Gloris at the Department of Philosophy and Politica
 ---
 # Contact
 
-**Daniel Gloris**  
-Research Associate and PhD Candidate
+**Daniel Gloris**<br>
+Research Assistant and PhD Candidate
 
-TU Dortmund University  
-Department of Philosophy and Political Science  
-Chair of Political Science
+TU Dortmund University<br>
+Department of Philosophy and Political Science<br>
+
 
 ## Contact details
 
-Email: [{{ site.data.profile.email }}](mailto:{{ site.data.profile.email }})  
-Phone: [{{ site.data.profile.phone }}](tel:+492317553104)
+Email: [daniel.gloris@tu-dortmund.de](mailto:daniel.gloris@tu-dortmund.de)<br>
+Phone: [(+49) 231 755-3104](tel:+492317553104)
 
 ## Postal address
 
-{{ site.data.profile.institution }}  
-{{ site.data.profile.address }}  
-{{ site.data.profile.postcode }} {{ site.data.profile.city }}  
-{{ site.data.profile.country }}
+TU Dortmund University<br>
+Emil-Figge-Str. 50<br>
+44227 Dortmund<br>
+Germany
 
-[University profile]({{ site.data.profile.profiles[0].url }})
+[University profile](https://ipp.ht.tu-dortmund.de/institut/personen/wissenschaftliche-mitarbeiterinnen-und-mitarbeiter/daniel-gloris-ma/)
