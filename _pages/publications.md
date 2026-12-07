@@ -23,7 +23,7 @@ For information on data and code availability, see [Replication materials]({{ '/
 1. {:.publication} Schmidt, P., Darowska, L., & Gloris, D. G. (2018). What Drives Threat, Attitudes towards Migrants and Identification with Populist Parties? Deprivation, Values or Racism? A Comparative Analysis of Poland and Germany. In F. Sztabiński, H. Domański, & P. B. Sztabiński (Eds.), *New Uncertainties and Anxieties in Europe – Seven Waves of the European Social Survey* (pp. 35–93). Peter Lang. [https://doi.org/10.3726/b13526](https://doi.org/10.3726/b13526){: .text-link .doi-link} (Book DOI).
 {: .publication-list}
 
-## Submitted manuscripts
+<!-- ## Submitted manuscripts
 {: #submitted-manuscripts}
 
 1. {:.publication} Gloris, D. (2026). *The Impact of Climate Change Threat on Authoritarian Aggression and Political Tolerance: Evidence from a Survey Experiment*. Submitted.
@@ -31,4 +31,4 @@ For information on data and code availability, see [Replication materials]({{ '/
 1. {:.publication} Gloris, D., & Schuck, C. (2026). *Alpine winter sports under pressure: Insights on the death and survival of ski resorts in Switzerland through the application of the QCA-method*. Under review.
 
 1. {:.publication} Gloris, D., & Schuck, C. (2026). *Understanding Different Pathways to a Revised Human Development Index: A Comparative Analysis of 100 Countries*. Submitted.
-{: .publication-list}
+{: .publication-list} -->
